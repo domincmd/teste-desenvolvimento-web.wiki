@@ -15,7 +15,7 @@ You can search the database using the container on the top left, which is labele
 ### Filtering
 You can filter the pokemons by simply checking/unchecking the boxes on the container, which will only give results where the checkboxes are checked (it does not care about unchecked ones). Upon clicking the filter button, the results will appear below the filter container in a grayish **scrollable container**.
 
-### Performing Actions
+## Performing Actions
 The action buttons are placed at the top right container of the screen, and are the +, the - and the Upd buttons.
 
 Clicking the + button will prompt you with the info for adding a new element.
